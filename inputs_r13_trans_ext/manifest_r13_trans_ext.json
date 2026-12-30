@@ -1,0 +1,81 @@
+{
+  "provenance_note": "Exact-rsid range extracts from official FinnGen R13 public release BGZF summary statistics via pysam remote Tabix range queries",
+  "fetch_date": "2026-12-30",
+  "coordinate_build": "GRCh38",
+  "public_bucket_url_template": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_{phenotype}.gz",
+  "query_rule": "For each of the 10 non-chr19 official Table S3 instruments (GRCh37 positions from S3), fetch [max(1,pos37-5000000), pos37+5000000] on contig str(chr), match exact rsID token in comma-separated rsids field, retain first 11 standard columns chrom,pos,ref,alt,rsids,nearest_genes,pval,mlogp,beta,sebeta,af_alt (omitting optional trailing af_alt_cases and af_alt_controls where present in 13-column files); verified mlogp=-log10(pval) within 1e-2 and alleles match S3 EA/OA after harmonisation",
+  "files": {
+    "R13_AUD_trans10_extracted.tsv": {
+      "sha256": "fcb03436740600b1e6a3ee98f35d1bad1b4326ee1eff2ede224192ae65c1090c",
+      "size_bytes": 878,
+      "n_rows": 10,
+      "source_url": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_AUD.gz",
+      "source_url_tbi": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_AUD.gz.tbi",
+      "phenotype_code": "AUD"
+    },
+    "R13_AUD_SWEDISH_trans10_extracted.tsv": {
+      "sha256": "1e401c9b5da726d39a9b75926ef42fdbb0076c30ac9d381fea48400886b6ea7d",
+      "size_bytes": 889,
+      "n_rows": 10,
+      "source_url": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_AUD_SWEDISH.gz",
+      "source_url_tbi": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_AUD_SWEDISH.gz.tbi",
+      "phenotype_code": "AUD_SWEDISH"
+    },
+    "R13_BMI_IRN_trans10_extracted.tsv": {
+      "sha256": "f3d9f8f86593d200a043574b16bdf370823e5c0fb934b3eafdfbf348984fb6b5",
+      "size_bytes": 902,
+      "n_rows": 10,
+      "source_url": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_BMI_IRN.gz",
+      "source_url_tbi": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_BMI_IRN.gz.tbi",
+      "phenotype_code": "BMI_IRN"
+    },
+    "R13_CIRRHOSIS_BROAD_trans10_extracted.tsv": {
+      "sha256": "ca5da062b443a3b2154bdec7748e82395d02ab1590cae052978603c6ec30888d",
+      "size_bytes": 875,
+      "n_rows": 10,
+      "source_url": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_CIRRHOSIS_BROAD.gz",
+      "source_url_tbi": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_CIRRHOSIS_BROAD.gz.tbi",
+      "phenotype_code": "CIRRHOSIS_BROAD"
+    },
+    "R13_F5_ALCOHOL_DEPENDENCE_trans10_extracted.tsv": {
+      "sha256": "fd3d34becfcd3f03da13a4bfa720e889c09f3481be5fd91d4944068caa9c0651",
+      "size_bytes": 883,
+      "n_rows": 10,
+      "source_url": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_F5_ALCOHOL_DEPENDENCE.gz",
+      "source_url_tbi": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_F5_ALCOHOL_DEPENDENCE.gz.tbi",
+      "phenotype_code": "F5_ALCOHOL_DEPENDENCE"
+    },
+    "R13_K11_ALCOLIV_trans10_extracted.tsv": {
+      "sha256": "0752c565d7f1114fade31a0176645e09f4060dabff55224abdf5cf3f3db99f5e",
+      "size_bytes": 879,
+      "n_rows": 10,
+      "source_url": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_K11_ALCOLIV.gz",
+      "source_url_tbi": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_K11_ALCOLIV.gz.tbi",
+      "phenotype_code": "K11_ALCOLIV"
+    },
+    "R13_K11_FIBROCHIRLIV_trans10_extracted.tsv": {
+      "sha256": "33d5d1ed9e363713ee344f4ee01fc51e3708641ab9253e46fcb9768e00a6174f",
+      "size_bytes": 881,
+      "n_rows": 10,
+      "source_url": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_K11_FIBROCHIRLIV.gz",
+      "source_url_tbi": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_K11_FIBROCHIRLIV.gz.tbi",
+      "phenotype_code": "K11_FIBROCHIRLIV"
+    },
+    "R13_NAFLD_trans10_extracted.tsv": {
+      "sha256": "930d2ed14a53b8167ae0c58ca97852e08778f077784611b5bb4d7d691a515f55",
+      "size_bytes": 882,
+      "n_rows": 10,
+      "source_url": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_NAFLD.gz",
+      "source_url_tbi": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_NAFLD.gz.tbi",
+      "phenotype_code": "NAFLD"
+    },
+    "R13_T2D_trans10_extracted.tsv": {
+      "sha256": "4f9da69d3d8228a7a96e7b1f701897638645f1b4d0caa504bacbc812fbcd89b2",
+      "size_bytes": 891,
+      "n_rows": 10,
+      "source_url": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_T2D.gz",
+      "source_url_tbi": "https://storage.googleapis.com/finngen-public-data-r13/summary_stats/finngen_R13_T2D.gz.tbi",
+      "phenotype_code": "T2D"
+    }
+  }
+}

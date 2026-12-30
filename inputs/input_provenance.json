@@ -1,0 +1,115 @@
+{
+  "finngen_r13_manifest_metadata": {
+    "AUD": {
+      "coordinate_build": "GRCh38",
+      "file": "R13_AUD_region_raw.tsv",
+      "min_pval_in_window": 1.21854e-05,
+      "n_rows_in_window": 8314,
+      "num_cases_manifest": 21274,
+      "num_controls_manifest": 478912,
+      "phenotype": "Alcohol use disorder, ICD-based"
+    },
+    "AUD_SWEDISH": {
+      "coordinate_build": "GRCh38",
+      "file": "R13_AUD_SWEDISH_region_raw.tsv",
+      "min_pval_in_window": 3.07249e-05,
+      "n_rows_in_window": 8314,
+      "num_cases_manifest": 29711,
+      "num_controls_manifest": 470475,
+      "phenotype": "Alcohol use disorder, Swedish definition"
+    },
+    "BMI_IRN": {
+      "coordinate_build": "GRCh38",
+      "file": "R13_BMI_IRN_region_raw.tsv",
+      "min_pval_in_window": 7.95536e-06,
+      "n_rows_in_window": 8314,
+      "num_cases_manifest": 362216,
+      "num_controls_manifest": 0,
+      "phenotype": "Body mass index, inverse-rank normalized"
+    },
+    "CIRRHOSIS_BROAD": {
+      "coordinate_build": "GRCh38",
+      "file": "R13_CIRRHOSIS_BROAD_region_raw.tsv",
+      "min_pval_in_window": 0.0012967,
+      "n_rows_in_window": 8314,
+      "num_cases_manifest": 6090,
+      "num_controls_manifest": 494096,
+      "phenotype": "Cirrhosis, broad definition used in the article https://doi.org/10.1101/594523"
+    },
+    "F5_ALCOHOL_DEPENDENCE": {
+      "coordinate_build": "GRCh38",
+      "file": "R13_F5_ALCOHOL_DEPENDENCE_region_raw.tsv",
+      "min_pval_in_window": 0.000380137,
+      "n_rows_in_window": 8314,
+      "num_cases_manifest": 12881,
+      "num_controls_manifest": 467033,
+      "phenotype": "Alcohol dependence"
+    },
+    "K11_ALCOLIV": {
+      "coordinate_build": "GRCh38",
+      "file": "R13_K11_ALCOLIV_region_raw.tsv",
+      "min_pval_in_window": 0.000174614,
+      "n_rows_in_window": 8314,
+      "num_cases_manifest": 4079,
+      "num_controls_manifest": 483811,
+      "phenotype": "Alcoholic liver disease"
+    },
+    "K11_FIBROCHIRLIV": {
+      "coordinate_build": "GRCh38",
+      "file": "R13_K11_FIBROCHIRLIV_region_raw.tsv",
+      "min_pval_in_window": 0.000465254,
+      "n_rows_in_window": 8314,
+      "num_cases_manifest": 2963,
+      "num_controls_manifest": 483811,
+      "phenotype": "Fibrosis and cirrhosis of liver"
+    },
+    "NAFLD": {
+      "coordinate_build": "GRCh38",
+      "file": "R13_NAFLD_region_raw.tsv",
+      "min_pval_in_window": 0.000133441,
+      "n_rows_in_window": 8314,
+      "num_cases_manifest": 3943,
+      "num_controls_manifest": 496243,
+      "phenotype": "Nonalcoholic fatty liver disease"
+    },
+    "T2D": {
+      "coordinate_build": "GRCh38",
+      "file": "R13_T2D_region_raw.tsv",
+      "min_pval_in_window": 4.31698e-05,
+      "n_rows_in_window": 8314,
+      "num_cases_manifest": 89727,
+      "num_controls_manifest": 396292,
+      "phenotype": "Type 2 diabetes, definitions combined"
+    }
+  },
+  "inputs": {
+    "chain/GRCh38_to_GRCh37.chain.gz": {
+      "sha256": "6bee5bfdd6defc0fb2bd388ef51819c32bbfae1d3e7a3345aa5ebbdc3dd492b1",
+      "source": "UCSC GRCh38_to_GRCh37 chain used by pipeline"
+    },
+    "jhep_mmc4_official_supplementary.xlsx": {
+      "sha256": "9c247daa166fc79ae27f6a9dbd63cf6183eb1314b736c89ce153cd21c501ce8c",
+      "source": "Rosoff et al. 2026 J Hepatol official supplementary Excel mmc4 (PMID 41747774)"
+    }
+  },
+  "gscan_trans10_tableS3_aligned_source": {
+    "source": "OpenGWAS API /api/associations for ieu-b-73 (Alcoholic drinks per week, GSCAN)",
+    "url": "https://api.opengwas.io/api/associations",
+    "query_dataset": "ieu-b-73",
+    "queried_variants": [
+      "rs1047891",
+      "rs1260326",
+      "rs13232861",
+      "rs13234378",
+      "rs2465585",
+      "rs28601761",
+      "rs4794048",
+      "rs72555385",
+      "rs73114872",
+      "rs79287178"
+    ],
+    "alignment": "Outcome beta aligned to official Rosoff Table S3 EA (Beta_aligned allele); allele flips verified exact EA/OA match",
+    "fetch_date": "2026-12-30",
+    "note": "Bundled offline for 10 trans-pQTL instrument MR on weekly drinks; no token stored"
+  }
+}

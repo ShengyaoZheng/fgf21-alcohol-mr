@@ -1,0 +1,35 @@
+{
+  "dataset_id": "ieu-b-73",
+  "pmid": "30643251",
+  "trait": "Alcoholic drinks per week (DrnkWk; GSCAN, Liu et al. 2019, Nature Genetics 51:237-244)",
+  "source_endpoint": "OpenGWAS API /api/associations (https://api.opengwas.io/api/associations)",
+  "catalogue_dataset_page": "https://opengwas.io/datasets/ieu-b-73",
+  "catalogue_sample_size_field": 335394,
+  "catalogue_n_snp_reported": 11887865,
+  "files": {
+    "gscan_ieub73_region_api_raw.tsv": {
+      "n_rows": 4882,
+      "size_bytes": 512572,
+      "sha256": "4ead09c11bb0b8abd86a3ea3d86a52c7cf4f672942cf06704c8f3dc568357c9b",
+      "n_column_name": "n",
+      "per_variant_n_min": 113243,
+      "per_variant_n_median": 485452.0,
+      "per_variant_n_max": 536436,
+      "role": "cis/regional outcome lookup for DPW",
+      "download_date_note": "Exact original download date of the regional query was not separately logged in local metadata; endpoint and immutable SHA-256 are recorded here rather than fabricating a date."
+    },
+    "gscan_trans10_tableS3_aligned.tsv": {
+      "n_rows": 10,
+      "size_bytes": 1342,
+      "sha256": "c16a19ef245247cc775f21e6784cc7ef32182ca49f72ca3a138f2d84c42c2b99",
+      "n_column_name": "n_gwas",
+      "per_variant_n_min": 484018,
+      "per_variant_n_median": 530016.0,
+      "per_variant_n_max": 536509,
+      "role": "10-SNP trans-pQTL outcome extraction on DPW aligned to official Table S3 EA",
+      "fetch_date_recorded": "2026-12-30 (documented in input_provenance.json under gscan_trans10_tableS3_aligned_source)"
+    }
+  },
+  "gwasinfo_api_note": "OpenGWAS /gwasinfo endpoint returns HTTP 401 without a personal JWT token (policy since 2024-05-01); no personal token was used for this re-check. Catalogue N = 335,394 matches values reported in multiple independent published MR studies using ieu-b-73, whereas API response files carry larger per-variant n values.",
+  "discrepancy_handling": "The catalogue sample-size field (335,394) is inconsistent with the per-variant n fields in the OpenGWAS API response files (regional median 485,452, max 536,436; trans-query median 530,016, max 536,509). The exact subset/version cause of this discrepancy remains unexplained by OpenGWAS documentation available to us; it is reported transparently as an unresolved metadata/version discrepancy, 335,394 is not treated as the effective analytic n, n is never used for inverse-variance weighting (weights depend only on SE), and zero overlap with UK Biobank is not assumed on the basis of these N fields."
+}

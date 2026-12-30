@@ -1,0 +1,44 @@
+{
+  "FGF21": {
+    "chrom": 19,
+    "end": 48758333,
+    "start": 48755524,
+    "strand": "+",
+    "symbol": "FGF21"
+  },
+  "FUT1": {
+    "chrom": 19,
+    "end": 48755390,
+    "start": 48748011,
+    "strand": "-",
+    "symbol": "FUT1"
+  },
+  "FUT2": {
+    "chrom": 19,
+    "end": 48705951,
+    "start": 48695953,
+    "strand": "+",
+    "symbol": "FUT2"
+  },
+  "FUT3": {
+    "chrom": 19,
+    "end": 5851535,
+    "start": 5842257,
+    "strand": "-",
+    "symbol": "FUT3"
+  },
+  "FUT6": {
+    "chrom": 19,
+    "end": 5839722,
+    "start": 5830361,
+    "strand": "-",
+    "symbol": "FUT6"
+  },
+  "IZUMO1": {
+    "chrom": 19,
+    "end": 48746909,
+    "start": 48740852,
+    "strand": "-",
+    "symbol": "IZUMO1"
+  }
+}

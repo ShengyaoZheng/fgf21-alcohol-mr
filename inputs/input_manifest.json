@@ -1,0 +1,110 @@
+{
+  "AUD_EUR_FGF21_raw_official.tsv": {
+    "sha256": "8a418094500d765db684e3e3e90a4d1db05592fbf465798a86afbdc1d3efa7bf",
+    "size_bytes": 384243
+  },
+  "AUD_EUR_TableS3_12IV.tsv": {
+    "sha256": "c0e639b8850745783222ad41e39c105be50c11dadf702dfb6a1a40cbf73578e3",
+    "size_bytes": 141696
+  },
+  "PAU_EUR_FGF21_raw_official.tsv": {
+    "sha256": "24d09b739440206869d2d10a6e2aab9b3863700c8dbb7c0fcc2f80b637720380",
+    "size_bytes": 513570
+  },
+  "PAU_EUR_TableS3_12IV.tsv": {
+    "sha256": "c34062621d3bc163678a1fefe1b212b8f1e3a775a91a67d7ff4dc10920439044",
+    "size_bytes": 178838
+  },
+  "R13_AUD_SWEDISH_region_raw.tsv": {
+    "sha256": "2465b6f5dc9a9cb9ccfa1212e41b55ec5c7170ccd6061f4cd04b40db7359b12a",
+    "size_bytes": 557831
+  },
+  "R13_AUD_region_raw.tsv": {
+    "sha256": "f828351be5da349f276233109eb6048e7cb5701e85bba2684b1713ba79a4b99a",
+    "size_bytes": 555598
+  },
+  "R13_BMI_IRN_region_raw.tsv": {
+    "sha256": "ee73d6687a630b0264106384ab13d2db3e12f3211d2b9d57f66260cbdb847385",
+    "size_bytes": 567798
+  },
+  "R13_CIRRHOSIS_BROAD_region_raw.tsv": {
+    "sha256": "fdcb8dcf944aa465ee2dc24f08b1e5c75cf065738d9f5a54002401606381ca5c",
+    "size_bytes": 552187
+  },
+  "R13_F5_ALCOHOL_DEPENDENCE_region_raw.tsv": {
+    "sha256": "c3bc58f5d7c96cae55f7a897716838ccae192ff10faf44085532b5dade5d389a",
+    "size_bytes": 554147
+  },
+  "R13_K11_ALCOLIV_region_raw.tsv": {
+    "sha256": "2e52232b0e817849336b05a0611870946f28fb8501252e8973725e60024ebbcf",
+    "size_bytes": 550767
+  },
+  "R13_K11_FIBROCHIRLIV_region_raw.tsv": {
+    "sha256": "f14e8b530b398246d891c2ed5cd1d8d530ed0f5cae64440cbad5e6cab7f5a4b6",
+    "size_bytes": 549544
+  },
+  "R13_NAFLD_region_raw.tsv": {
+    "sha256": "c93e2a8913838f88ee3365f6d40ccbe33dd9e6929b7e5f1d22f5b423ba5db7a6",
+    "size_bytes": 551068
+  },
+  "R13_T2D_region_raw.tsv": {
+    "sha256": "47c3ea97f8471f5ea973fc09f7209e5d5d2ae678a5fb8ae3cea0ca158e470bf5",
+    "size_bytes": 561091
+  },
+  "Zhou_00README.txt": {
+    "sha256": "2602435952fa128fdedd4bfe6e303561a9697df5f52f85dcacd9c9891f917546",
+    "size_bytes": 1271
+  },
+  "chain/GRCh38_to_GRCh37.chain.gz": {
+    "sha256": "6bee5bfdd6defc0fb2bd388ef51819c32bbfae1d3e7a3345aa5ebbdc3dd492b1",
+    "size_bytes": 730394
+  },
+  "gene_track.json": {
+    "sha256": "0b92530834a362f7e497e3c26efbb1ec6240b3c6c42a57ab8afc6af09c81c1a0",
+    "size_bytes": 712
+  },
+  "gscan_ieub73_region_api_raw.tsv": {
+    "sha256": "4ead09c11bb0b8abd86a3ea3d86a52c7cf4f672942cf06704c8f3dc568357c9b",
+    "size_bytes": 512572
+  },
+  "input_provenance.json": {
+    "sha256": "149b8608c046a0ae6666d38a3dedf28b1536e9d6bb545d2bba5523bef75b9798",
+    "size_bytes": 4051
+  },
+  "jhep_mmc4_official_supplementary.xlsx": {
+    "sha256": "9c247daa166fc79ae27f6a9dbd63cf6183eb1314b736c89ce153cd21c501ce8c",
+    "size_bytes": 7831886
+  },
+  "ld_ref/eur_sub.bed": {
+    "sha256": "a95c5698da0ead5003eb5f148495f0ccdfcc19711bd94d0538f3ba3bb35a8820",
+    "size_bytes": 1373544
+  },
+  "ld_ref/eur_sub.bim": {
+    "sha256": "98d2e5cdd424c28fa1a66e8dc70dfd186b3a848c2a25397bc1379cc157289a02",
+    "size_bytes": 388911
+  },
+  "ld_ref/eur_sub.fam": {
+    "sha256": "a9d7b791e70aec4903a62d11c44d2a9c7fc9104351523c090c6c7f32dbd0c1ce",
+    "size_bytes": 12225
+  },
+  "ld_ref/eur_sub.raw.gz": {
+    "sha256": "c99a9fbe9ba19e6d2579ec90c04c8a7cb2883c001b356dfe95d50a137c6a6283",
+    "size_bytes": 969008
+  },
+  "liverfat_GCST90029073_region_api_raw.tsv": {
+    "sha256": "33cbd4c09c466ba284aa7d02795acbb95143d15d43748a96d74ecaf36b6df846",
+    "size_bytes": 410815
+  },
+  "olink_fgf21_cis_raw.tsv": {
+    "sha256": "04ba11df783b3ab81289f9261637f3e7c99c8b531ce879f53ad7a4b9943523b9",
+    "size_bytes": 2942010
+  },
+  "quickdraws_fgf21_region_official_extract.tsv": {
+    "sha256": "df6c6769dde97acd8d24a598dde4d5036a297e9223f58972624b58adc054933d",
+    "size_bytes": 378226
+  },
+  "gscan_trans10_tableS3_aligned.tsv": {
+    "sha256": "c16a19ef245247cc775f21e6784cc7ef32182ca49f72ca3a138f2d84c42c2b99",
+    "size_bytes": 1342
+  }
+}
